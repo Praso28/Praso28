@@ -25,4 +25,6 @@ Computer Science student at **IIIT Vadodara** building **edge AI and computer vi
 
 `Python` `C/C++` `TypeScript` · `TensorRT` `DeepStream` `GStreamer` `PyTorch` · `FastAPI` `Next.js` `React` `Supabase` `PostgreSQL` · `Docker` `Linux` `Jetson`
 
-<!-- Add your LinkedIn / portfolio link here, e.g. [LinkedIn](https://www.linkedin.com/in/<you>) -->
+#### 🔗 Find me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-p--3d.vercel.app-000000?logo=vercel&logoColor=white)](https://p-3d.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-pranay--solanki-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranay-solanki)
