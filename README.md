@@ -17,7 +17,7 @@ Computer Science student at **IIIT Vadodara** building **edge AI and computer vi
 | [Multi-stream DeepStream on Jetson](https://github.com/Praso28/deepstream-custom-JETSON) | Headless `pyds` pipeline running YOLO across 16 RTSP streams on an Orin Nano, with async MQTT telemetry |
 | [GPS-denied visual navigation](https://github.com/Praso28/drone_tracking) | Locates a UAV by matching camera frames to satellite maps: SuperPoint, FAISS, LightGlue and an EKF on Jetson |
 | [RAGtales](https://github.com/Praso28/RAGtales) | Writes books grounded in your own documents, with FastAPI, ChromaDB, React and pluggable LLMs |
-| [Café POS](https://github.com/Praso28/POS-cafe) | POS, kitchen display and QR self-ordering on Next.js 14 and Supabase Realtime |
+| [Café POS](https://github.com/Praso28/POS-cafe) | POS, kitchen display and QR self-ordering on Next.js 15 and Supabase Realtime |
 | [VMI Monitor](https://github.com/Praso28/vmi-monitor) | Detects rootkits and process hollowing from outside the VM, using LibVMI in C |
 | [NVIDIA Reasoning Challenge](https://github.com/Praso28/nvidia-reasoning-SFT-on-Nemotron30BA3B-) | Solvers, reasoning traces and SFT data for Nemotron 30B-A3B |
 
